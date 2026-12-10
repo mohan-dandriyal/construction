@@ -1,9 +1,7 @@
 import React from 'react'
 import ProjectCard from '../component/project/ProjectCard'
 import InnerPageHeroSection from '../component/InnerPageHeroSection'
-import siteData from "@/app/data/site.json"
-
-function Project() {
+import { siteData } from "@/app/utills/templateData";function Project() {
   return (
     <div>
 

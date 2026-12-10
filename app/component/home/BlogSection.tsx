@@ -1,10 +1,9 @@
 
 "use client";
 
-import blogs from "@/app/data/blog.json";
+import { blogData as blogs } from "@/app/utills/templateData";
 
-import homeData from "@/app/data/home.json"
-import BlogCard from "../BlogCard";
+import { homeData } from "@/app/utills/templateData";import BlogCard from "../BlogCard";
 import {
   Eyebrow,
   SectionDescription,
@@ -46,7 +45,7 @@ export default function BlogSection() {
 
       {/* Dynamic blog cards */}
       <div className="mx-auto mt-10 grid max-w-[1280px] gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {visibleBlogs.map((post, index) => (
+        {visibleBlogs.map((post: any, index: any) => (
           <BlogCard
             key={index +1}
             post={post}

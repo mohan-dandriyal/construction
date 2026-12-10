@@ -1,4 +1,4 @@
-import data from "@/app/data/team.json";
+import { teamData as data } from "@/app/utills/templateData";
 
 export type TeamMember = {
   slug: string;

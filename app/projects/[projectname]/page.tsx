@@ -5,11 +5,11 @@ import ProjectOverview from "@/app/component/project/Projectoverview";
 import ProjectShowcase from "@/app/component/project/Projectshowcase";
 import ProjectSpecifications from "@/app/component/project/ProjectSpecifications";
 import LoadingScreen from "@/app/component/LoadingScreen";
-import siteData from "@/app/data/site.json";
-import projectsData from "@/app/data/projects.json";
+import { siteData } from "@/app/utills/templateData";
+import { projectsData } from "@/app/utills/templateData";
 
 export function generateStaticParams() {
-  return projectsData.projects.map((p) => ({
+  return projectsData.projects.map((p: any) => ({
     projectname: p.id,
   }));
 }
@@ -24,7 +24,7 @@ async function ProjectDetailContent({ params }: PageProps) {
 
   const project =
     projectsData.projects.find(
-      (p, idx) =>
+      (p: any, idx: any) =>
         p.id.toLowerCase() === decoded || String(idx + 1) === decoded
     ) ?? projectsData.projects[0];
 

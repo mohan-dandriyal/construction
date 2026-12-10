@@ -21,7 +21,7 @@ import {
 
 import "swiper/css";
 
-import data from "@/app/data/home.json";
+import { homeData as data } from "@/app/utills/templateData";
 import { LinearBgButton } from "../ui/ThemeButtons";
 import {
   Eyebrow,
@@ -56,7 +56,6 @@ export default function ProjectSection() {
 
   return (
     <section
-      id={section.id}
       className={`${serif.variable} ${sans.variable} ${condensed.variable} px-4 py-14 font-[family-name:var(--font-sans)] sm:px-8 lg:px-0 lg:py-20`}
       style={{ backgroundColor: section.background }}
     >
@@ -111,7 +110,7 @@ export default function ProjectSection() {
               setActive(swiper.realIndex);
             }}
           >
-            {projects.map((project) => (
+            {projects.map((project: any) => (
               <SwiperSlide key={project.id}>
                 <div className="relative lg:h-[640px]">
                   {/* Project image */}
@@ -203,7 +202,7 @@ export default function ProjectSection() {
               role="tablist"
               aria-label={navigation.paginationAriaLabel}
             >
-              {projects.map((project, index) => (
+              {projects.map((project: any, index: any) => (
                 <button
                   key={project.id}
                   type="button"

@@ -3,7 +3,7 @@
 import { Playfair_Display, Inter } from "next/font/google";
 import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { House, Sofa, Sun, TreePalm, type LucideIcon } from "lucide-react";
-import projectsData from "@/app/data/projects.json";
+import { projectsData } from "@/app/utills/templateData";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],

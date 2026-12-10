@@ -5,7 +5,7 @@ import { motion, type Variants } from "framer-motion";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { LinearBgButton } from "@/app/component/ui/ThemeButtons";
-import blogData from "@/app/data/blog.json";
+import { blogData } from "@/app/utills/templateData";
 
 const imageVariants: Variants = {
   rest: { scale: 1 },

@@ -11,7 +11,7 @@ import {
   House,
   Leaf,
 } from "lucide-react";
-import homeData from "@/app/data/home.json";
+import { homeData } from "@/app/utills/templateData";
 import {
   SectionDescription,
   SectionHeiglightText,
@@ -21,7 +21,7 @@ import {
 const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 const featureIcons = [Users, Lightbulb, Settings, BadgeCheck, House, Leaf];
-const features = homeData.whyChooseUs.features.map((feature, index) => ({
+const features = homeData.whyChooseUs.features.map((feature: any, index: any) => ({
   ...feature,
   icon: featureIcons[index % featureIcons.length],
 }));
@@ -95,7 +95,7 @@ export default function WhyChooseUs() {
             viewport={{ once: true, amount: 0.2 }}
             className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-3"
           >
-            {features.map(({ icon: Icon, title, text }) => (
+            {features.map(({ icon: Icon, title, text }: any) => (
               <motion.li
                 key={title}
                 variants={card}

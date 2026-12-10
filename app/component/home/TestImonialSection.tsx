@@ -8,7 +8,7 @@ import {
   useReducedMotion,
 } from "framer-motion";
 
-import testimonialsData from "@/app/data/home.json";
+import { homeData as testimonialsData } from "@/app/utills/templateData";
 import { Eyebrow, SectionHeiglightText, SectionTitle } from "../SectionHeader";
 
 const data = testimonialsData.testimonialSec;
@@ -100,7 +100,7 @@ export default function TestimonialSection() {
             >
               {/* Navigation dots */}
               <div className="flex flex-row gap-[18px] px-6 pt-5 lg:flex-col lg:justify-center lg:pl-10 lg:pr-14 lg:pt-0 xl:pl-14 xl:pr-20">
-                {testimonials.map((testimonial, i) => (
+                {testimonials.map((testimonial: any, i: any) => (
                   <motion.button
                     key={testimonial.name}
                     type="button"

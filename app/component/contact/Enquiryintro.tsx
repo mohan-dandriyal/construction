@@ -25,7 +25,7 @@ const socialIconMap = {
   pinterest: Pinterest,
 } as const;
 
-const socials = contactSocials.map((s) => ({
+const socials = contactSocials.map((s: any) => ({
   ...s,
   Icon: socialIconMap[s.icon as keyof typeof socialIconMap] ?? Instagram,
 }));
@@ -73,7 +73,7 @@ export default function EnquiryIntro() {
       <Reveal delay={0.4}>
         <span className="mt-8 block h-px w-full max-w-64 bg-[#d4a050]" />
         <ul className="mt-8 flex items-center gap-7">
-          {socials.map(({ label, href, Icon }) => (
+          {socials.map(({ label, href, Icon }: any) => (
             <li key={label}>
               <a
                 href={href}

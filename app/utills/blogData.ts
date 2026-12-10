@@ -1,2 +1,2 @@
-import data from "@/app/data/blog.json";
+import { blogData as data } from "@/app/utills/templateData";
 export const blogs = data.blogs;

@@ -8,7 +8,7 @@ import {
   Box,
   type LucideIcon,
 } from "lucide-react";
-import data from "@/app/data/contact.json";
+import { contactData as data } from "@/app/utills/templateData";
 
 export const contactSection = data.section;
 export const intro = data.intro;
@@ -18,7 +18,7 @@ export const contactSocials = data.socials;
 
 export type ContactLine = { icon: LucideIcon; main: string; sub: string[] };
 const contactIcons = { phone: Phone, mail: Mail, location: MapPin } as const;
-export const contactLines: ContactLine[] = data.contactLines.map((line) => ({
+export const contactLines: ContactLine[] = data.contactLines.map((line: any) => ({
   ...line,
   icon: contactIcons[line.kind as keyof typeof contactIcons],
 }));
@@ -33,7 +33,7 @@ const featureIcons = {
   shield: ShieldCheck,
   box: Box,
 } as const;
-export const features: Feature[] = data.features.map((feature) => ({
+export const features: Feature[] = data.features.map((feature: any) => ({
   ...feature,
   icon: featureIcons[feature.kind as keyof typeof featureIcons],
 }));

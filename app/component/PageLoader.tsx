@@ -3,7 +3,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import LoadingScreen from "./LoadingScreen";
-import siteData from "@/app/data/site.json";
+import { siteData } from "@/app/utills/templateData";
 
 const LOADING_MS = siteData.loading.durationMs;
 

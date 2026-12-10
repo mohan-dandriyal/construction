@@ -1,9 +1,6 @@
 import BlogSection from "../component/blog/BlogSection"
 import InnerPageHeroSection from "../component/InnerPageHeroSection"
-import siteData from "@/app/data/site.json"
-
-
-function Blog() {
+import { siteData } from "@/app/utills/templateData";function Blog() {
     return (
         <div>
             <InnerPageHeroSection

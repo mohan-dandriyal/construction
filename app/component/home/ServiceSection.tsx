@@ -11,7 +11,7 @@ import {
 
 import { Playfair_Display, Poppins } from "next/font/google";
 import ServiceCard from "./ServiceCard";
-import serviceData from "@/app/data/services.json";
+import { servicesData as serviceData } from "@/app/utills/templateData";
 import {
   Eyebrow,
   SectionDescription,
@@ -32,7 +32,7 @@ const sans = Poppins({
 });
 
 const serviceIcons = [House, Warehouse, Box, Sofa, PencilRuler, Leaf];
-const services = serviceData.items.map((service, index) => ({
+const services = serviceData.items.map((service: any, index: any) => ({
   ...service,
   icon: serviceIcons[index % serviceIcons.length],
 }));
@@ -64,7 +64,7 @@ function ServiceSection() {
 
         {/* Grid */}
         <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((service, i) => (
+          {services.map((service: any, i: any) => (
             <ServiceCard
               key={service.slug}
               service={service}

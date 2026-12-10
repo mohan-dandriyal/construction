@@ -11,7 +11,7 @@ import {
 import { Playfair_Display, Poppins } from "next/font/google";
 import { motion, useReducedMotion } from "framer-motion";
 
-import data from "@/app/data/home.json";
+import { homeData as data } from "@/app/utills/templateData";
 const processData = data.process;
 
 import {
@@ -156,7 +156,7 @@ export default function ProcessSection() {
 
         {/* Process steps */}
         <ol className="relative mx-auto mt-14 grid grid-cols-1 gap-y-14 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-16 lg:mt-20 lg:grid-cols-4 lg:gap-x-0 lg:gap-y-0">
-          {steps.map((step, index) => {
+          {steps.map((step: any, index: any) => {
             const Icon = iconMap[step.icon] ?? HardHat;
 
             return (

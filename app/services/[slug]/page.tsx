@@ -6,7 +6,7 @@ import ServiceDetail from "@/app/component/service-details/ServiceDetail";
 import { services } from "@/app/utills/services";
 import { Suspense } from "react";
 import LoadingScreen from "@/app/component/LoadingScreen";
-import siteData from "@/app/data/site.json";
+import { siteData } from "@/app/utills/templateData";
 
 const serif = Playfair_Display({
     subsets: ["latin"],

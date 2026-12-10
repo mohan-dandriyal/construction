@@ -13,7 +13,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 
-import service from "@/app/data/services.json";
+import { servicesData as service } from "@/app/utills/templateData";
 import ServiceCard from "@/app/component/home/ServiceCard";
 import { Playfair_Display, Poppins } from "next/font/google";
 import {
@@ -81,7 +81,7 @@ function Services() {
 
         {/* Grid */}
         <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-          {visibleServices.map((item, i) => (
+          {visibleServices.map((item: any, i: any) => (
             <ServiceCard
               key={start + i}
               service={{

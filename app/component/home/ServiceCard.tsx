@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, type LucideIcon } from "lucide-react";
-import serviceData from "@/app/data/services.json";
+import { servicesData as serviceData } from "@/app/utills/templateData";
 
 function ServiceCard({
   service,

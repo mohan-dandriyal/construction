@@ -7,7 +7,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { AlarmClock, ChevronDown, Mail, Phone, X } from "lucide-react";
 import { FaLinkedinIn, FaTwitter, FaFacebookF, FaInstagram } from "react-icons/fa";
 import type { Dispatch, SetStateAction } from "react";
-import siteData from "@/app/data/site.json";
+import { siteData } from "@/app/utills/templateData";
 
 type NavItem = {
   label: string;
@@ -23,7 +23,7 @@ const contactIconMap = {
   clock: AlarmClock,
 } as const;
 
-const contactInfo = siteData.navigation.contactInfo.map((info) => ({
+const contactInfo = siteData.navigation.contactInfo.map((info: any) => ({
   ...info,
   icon: contactIconMap[info.kind as keyof typeof contactIconMap] ?? Phone,
 }));
@@ -35,7 +35,7 @@ const socialIconMap = {
   instagram: FaInstagram,
 } as const;
 
-const socials = siteData.navigation.socials.map((social) => ({
+const socials = siteData.navigation.socials.map((social: any) => ({
   ...social,
   icon: socialIconMap[social.icon as keyof typeof socialIconMap] ?? FaTwitter,
 }));
@@ -180,7 +180,7 @@ export default function Navbar({ menuOpen, setMenuOpen }: NavbarProps) {
             </nav>
 
             <div className="grid gap-4 px-6 py-8">
-              {contactInfo.map(({ icon: Icon, label, value }) => (
+              {contactInfo.map(({ icon: Icon, label, value }: any) => (
                 <div key={label} className="flex items-start gap-5">
                   <Icon size={25} strokeWidth={1.5} className="mt-1 flex-none" />
                   <div>
@@ -194,7 +194,7 @@ export default function Navbar({ menuOpen, setMenuOpen }: NavbarProps) {
             </div>
 
             <div className="mt-auto grid grid-cols-4 divide-x divide-white/10 border-t border-white/10">
-              {socials.map(({ icon: Icon, label, href }) => (
+              {socials.map(({ icon: Icon, label, href }: any) => (
                 <a
                   key={label}
                   href={href}

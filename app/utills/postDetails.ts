@@ -1,4 +1,4 @@
-import data from "@/app/data/blog.json";
+import { blogData as data } from "@/app/utills/templateData";
 
 export interface PostSection {
   title: string;

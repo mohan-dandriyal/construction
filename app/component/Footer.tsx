@@ -18,7 +18,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 
-import footerData from "@/app/data/footer.json";
+import { footerData } from "@/app/utills/templateData";
 
 type RevealFrom = {
   x?: number;
@@ -229,7 +229,7 @@ export default function Footer() {
 
             <div className="mt-8 flex gap-4">
 
-              {socials.map((social, i) => {
+              {socials.map((social: any, i: any) => {
                 const Icon =
                   socialIconMap[social.icon] ?? Facebook;
 
@@ -288,7 +288,7 @@ export default function Footer() {
 
             <ul className="space-y-[18px]">
 
-              {navigation.map((item, i) => (
+              {navigation.map((item: any, i: any) => (
                 <motion.li
                   key={item.label}
                   {...reveal(
@@ -339,7 +339,7 @@ export default function Footer() {
 
             <ul className="space-y-[15px]">
 
-              {services.map((service, i) => (
+              {services.map((service: any, i: any) => (
                 <motion.li
                   key={service.title}
                   {...reveal(
@@ -390,7 +390,7 @@ export default function Footer() {
 
             <ul className="space-y-6">
 
-              {contactLines.map((contact, i) => {
+              {contactLines.map((contact: any, i: any) => {
                 const Icon =
                   contactIconMap[
                     contact.icon as keyof typeof contactIconMap
@@ -424,7 +424,7 @@ export default function Footer() {
 
                     <div className="text-sm leading-7">
 
-                      {contact.lines.map((line, index) => (
+                      {contact.lines.map((line: any, index: any) => (
                         <div key={`${contact.id}-${index}`}>
                           {line}
                         </div>

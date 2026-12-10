@@ -6,7 +6,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Menu, X } from "lucide-react";
 import Navbar from "../ui/Navbar";
-import siteData from "@/app/data/site.json";
+import { siteData } from "@/app/utills/templateData";
 
 export default function HeroSection() {
   const [menuOpen, setMenuOpen] = useState(false);

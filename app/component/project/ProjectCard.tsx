@@ -7,7 +7,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { Building2, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { LinearBgButton } from "../ui/ThemeButtons";
 import { Eyebrow, SectionHeiglightText, SectionTitle } from "../SectionHeader";
-import data from "@/app/data/projects.json";
+import { projectsData as data } from "@/app/utills/templateData";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -58,7 +58,7 @@ export default function ProjectCard() {
           ref={sectionRef}
           className={`${dmSans.className} flex flex-col gap-10 overflow-hidden px-4 py-12 sm:px-6 lg:px-10 lg:py-10`}
         >
-          {visibleProjects.map((project, i) => {
+          {visibleProjects.map((project: any, i: any) => {
             const ind = start + i;
 
             return (

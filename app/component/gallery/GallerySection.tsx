@@ -18,7 +18,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-import data from "@/app/data/gallery.json";
+import { galleryData as data } from "@/app/utills/templateData";
 
 import { Playfair_Display, Poppins } from "next/font/google";
 import {
@@ -66,7 +66,7 @@ export default function GallerySection() {
   const filteredItems =
     selectedCategory === "All"
       ? data.items
-      : data.items.filter((item) => item.category === selectedCategory);
+      : data.items.filter((item: any) => item.category === selectedCategory);
 
   const activeItem: (typeof data.items)[number] | null =
     activeModalIndex !== null ? filteredItems[activeModalIndex] ?? null : null;
@@ -124,7 +124,7 @@ export default function GallerySection() {
 
         {/* Dynamic Category Filter Tabs */}
         <div className="mt-10 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
-          {data.categories.map((cat) => {
+          {data.categories.map((cat: any) => {
             const isActive = selectedCategory === cat;
             return (
               <button
@@ -152,7 +152,7 @@ export default function GallerySection() {
           className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:gap-8"
         >
           <AnimatePresence mode="popLayout">
-            {filteredItems.map((item, index) => (
+            {filteredItems.map((item: any, index: any) => (
               <motion.article
                 key={item.id}
                 layout

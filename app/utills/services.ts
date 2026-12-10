@@ -1,4 +1,4 @@
-import data from "@/app/data/services.json";
+import { servicesData as data } from "@/app/utills/templateData";
 
 export type Step = { title: string; description: string };
 
@@ -30,7 +30,7 @@ export function splitLast(text: string): [string, string] {
 export const serviceSection = data.section;
 export const serviceDetailText = data.detail;
 export const defaultSteps: Step[] = data.defaultSteps;
-export const services: Service[] = data.items.map((service) => ({
+export const services: Service[] = data.items.map((service: any) => ({
   ...service,
   steps: defaultSteps,
 }));

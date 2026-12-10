@@ -18,7 +18,7 @@ import {
   CalendarDays,
   ChevronRight,
 } from "lucide-react";
-import projectsData from "@/app/data/projects.json";
+import { projectsData } from "@/app/utills/templateData";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Playfair_Display, Barlow } from "next/font/google";
-import homeData from "@/app/data/home.json";
+import { homeData } from "@/app/utills/templateData";
 
 const serif = Playfair_Display({
   subsets: ["latin"],
@@ -104,7 +104,7 @@ export default function StatsCounterSection() {
         className={`${serif.variable} ${sans.variable} border-y border-white/[0.04] bg-[#0a1118] px-4 py-2 font-[family-name:var(--font-sans)] sm:px-8 lg:py-3`}
       >
         <div className="mx-auto grid max-w-350 grid-cols-2 lg:grid-cols-4">
-          {stats.map((stat, i) => (
+          {stats.map((stat: any, i: any) => (
             <StatItem key={stat.label} {...stat} index={i} />
           ))}
         </div>

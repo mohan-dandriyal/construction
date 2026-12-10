@@ -5,7 +5,7 @@ import { motion, useReducedMotion, type MotionProps } from "framer-motion";
 import { Lightbulb, Users, Leaf, Award, ArrowRight } from "lucide-react";
 
 import { LinearBgButton } from "./ui/ThemeButtons";
-import homeData from "@/app/data/home.json";
+import { homeData } from "@/app/utills/templateData";
 import {
   Eyebrow,
   SectionDescription,
@@ -17,7 +17,7 @@ const GOLD = "#c8963e";
 
 const featureIcons = [Lightbulb, Users, Leaf, Award];
 
-const features = homeData.about.features.map((label, index) => ({
+const features = homeData.about.features.map((label: any, index: any) => ({
   Icon: featureIcons[index % featureIcons.length],
   label,
 }));
@@ -159,7 +159,7 @@ export default function AboutSection({
             }}
             className="mt-10 grid grid-cols-1 gap-y-5 sm:grid-cols-2"
           >
-            {features.map(({ Icon, label }, index) => (
+            {features.map(({ Icon, label }: any, index: any) => (
               <motion.div
                 key={`${label}-${index}`}
                 variants={{

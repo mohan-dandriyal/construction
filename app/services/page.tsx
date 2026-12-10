@@ -2,9 +2,7 @@
 import React from 'react'
 import InnerPageHeroSection from '../component/InnerPageHeroSection'
 import Services from '../component/services/Services'
-import siteData from "@/app/data/site.json"
-
-function ServicesPage() {
+import { siteData } from "@/app/utills/templateData";function ServicesPage() {
     return (
         <div>
             <InnerPageHeroSection

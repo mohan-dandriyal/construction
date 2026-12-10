@@ -3,9 +3,7 @@ import React from 'react'
 import InnerPageHeroSection from '../component/InnerPageHeroSection'
 import EnquirySection from '../component/contact/Enquirysection'
 import MapLocation from '../component/contact/MapLocation'
-import siteData from "@/app/data/site.json"
-
-function EnquiryNow() {
+import { siteData } from "@/app/utills/templateData";function EnquiryNow() {
   return (
     <div>
       <InnerPageHeroSection

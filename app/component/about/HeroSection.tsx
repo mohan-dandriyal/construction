@@ -1,6 +1,6 @@
 
 import InnerPageHeroSection from "../InnerPageHeroSection";
-import siteData from "@/app/data/site.json";
+import { siteData } from "@/app/utills/templateData";
 
 
 export default function HeroSection() {

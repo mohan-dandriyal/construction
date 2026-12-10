@@ -7,7 +7,7 @@ import {
   SectionHeiglightText,
   SectionTitle,
 } from "../SectionHeader";
-import blog from "@/app/data/blog.json";
+import { blogData as blog } from "@/app/utills/templateData";
 
 export default function BlogSection() {
   return (
@@ -30,7 +30,7 @@ export default function BlogSection() {
       />
 
       <div className="mx-auto mt-10 grid max-w-7xl gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {blog.blogs?.map((post, i) => (
+        {blog.blogs?.map((post: any, i: any) => (
           <BlogCard key={post.slug ?? i + 1} post={post} ind={i} />
         ))}
       </div>

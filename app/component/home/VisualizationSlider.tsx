@@ -8,7 +8,7 @@ import type { Swiper as SwiperInstance } from "swiper";
 import { A11y, Keyboard } from "swiper/modules";
 import { ChevronLeft, ChevronRight, Boxes } from "lucide-react";
 import { Libre_Baskerville, Barlow, Barlow_Condensed } from "next/font/google";
-import homeData from "@/app/data/home.json";
+import { homeData } from "@/app/utills/templateData";
 
 import "swiper/css";
 
@@ -69,7 +69,7 @@ export default function VisualizationSlider() {
           onSwiper={(swiper) => (swiperRef.current = swiper)}
           onSlideChange={(swiper) => setActive(swiper.realIndex)}
         >
-          {slides.map((slide) => (
+          {slides.map((slide: any) => (
             <SwiperSlide key={slide.title}>
               <div className="relative lg:h-[740px]">
                 {/* Image */}
@@ -125,7 +125,7 @@ export default function VisualizationSlider() {
           role="tablist"
           aria-label={navigation.paginationAriaLabel}
         >
-          {slides.map((slide, i) => (
+          {slides.map((slide: any, i: any) => (
             <button
               key={slide.title}
               type="button"

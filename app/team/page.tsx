@@ -1,9 +1,7 @@
 import React from 'react'
 import InnerPageHeroSection from '../component/InnerPageHeroSection'
 import TeamSection from '../component/team/Teamsection'
-import siteData from "@/app/data/site.json"
-
-function Teams() {
+import { siteData } from "@/app/utills/templateData";function Teams() {
     return (
         <div>
             <InnerPageHeroSection

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import InnerPageHeroSection from "../component/InnerPageHeroSection";
 import GallerySection from "../component/gallery/GallerySection";
-import siteData from "@/app/data/site.json";
+import { siteData } from "@/app/utills/templateData";
 
 export const metadata: Metadata = {
   title: siteData.pageHeroes.gallery.metaTitle,

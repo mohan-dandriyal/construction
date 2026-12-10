@@ -6,11 +6,11 @@ import {
   PencilRuler,
   Leaf,
 } from "lucide-react";
-import serviceData from "@/app/data/services.json";
+import { servicesData as serviceData } from "@/app/utills/templateData";
 
 const serviceIcons = [House, Warehouse, Box, Sofa, PencilRuler, Leaf];
 
-const services = serviceData.items.map((item, index) => ({
+const services = serviceData.items.map((item: any, index: any) => ({
   ...item,
   icon: serviceIcons[index % serviceIcons.length],
 }));

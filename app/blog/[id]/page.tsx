@@ -7,7 +7,7 @@ import { Playfair_Display, Poppins } from "next/font/google";
 import { posts } from "@/app/utills/postDetails";
 import InnerPageHeroSection from "@/app/component/InnerPageHeroSection";
 import LoadingScreen from "@/app/component/LoadingScreen";
-import siteData from "@/app/data/site.json";
+import { siteData } from "@/app/utills/templateData";
 
 const serif = Playfair_Display({
   subsets: ["latin"],

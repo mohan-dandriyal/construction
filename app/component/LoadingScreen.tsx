@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import siteData from "@/app/data/site.json";
+import { siteData } from "@/app/utills/templateData";
 
 export default function LoadingScreen() {
   return (
